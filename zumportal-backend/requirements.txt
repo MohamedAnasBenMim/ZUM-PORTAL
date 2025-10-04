@@ -1,0 +1,14 @@
+djangorestframework
+django-cors-headers
+PyJWT
+lazy
+djangorestframework-simplejwt
+djongo
+djangorestframework-jwt
+python-dateutil
+gunicorn
+psycopg2-binary
+openpyxl
+Pillow
+typing-extensions
+

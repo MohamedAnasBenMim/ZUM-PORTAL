@@ -1,0 +1,43 @@
+[
+    {
+      "model": "leaves.LeaveType",
+      "pk": 1,
+      "fields": {
+        "name": "Personal Leave",
+        "description": "",
+        "minDays":0.5,
+        "maxDays":4
+      }
+    },
+    {
+        "model": "leaves.LeaveType",
+        "pk": 2,
+        "fields": {
+            "name": "Annual Leave",
+            "description": "",
+            "minDays":5,
+            "maxDays":30
+        }
+      },
+      {
+        "model": "leaves.LeaveType",
+        "pk": 3,
+        "fields": {
+            "name": "Recovery Leave",
+            "description": "",
+            "minDays":0.5,
+            "maxDays":2
+        }
+      },
+      {
+        "model": "leaves.LeaveType",
+        "pk": 4,
+        "fields": {
+            "name": "Emergency Leave",
+            "description": "",
+            "minDays":0.5,
+            "maxDays":2
+        }
+      }
+  ]
+  
